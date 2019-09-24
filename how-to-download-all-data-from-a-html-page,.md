@@ -1,6 +1,6 @@
-library(rvest)
-library(stringr)
-page <- read_html("http://ghdx.healthdata.org/us-data")
+library(rvest)  
+library(stringr)  
+page <- read_html("http://ghdx.healthdata.org/us-data")  
 
 urls <- page %>% 
 
