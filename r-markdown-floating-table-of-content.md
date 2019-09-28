@@ -1,15 +1,15 @@
----
-title: "Rmarkdown Example to show a floating table of content"
-output:
-  html_document:
-    toc: true
-    toc_float: true
-    toc_depth: 3
+---  
+title: "Rmarkdown Example to show a floating table of content"  
+output:  
+  html_document:  
+    toc: true  
+    toc_float: true  
+    toc_depth: 3  
     
----
+---  
 
 
-# Section 1
+# Section 1  
 abc  
 
 ## Section 1.1  
