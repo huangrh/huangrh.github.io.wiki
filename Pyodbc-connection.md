@@ -19,7 +19,8 @@
 > def as_pandas_DataFrame(cursor):
 >    names =[element.upper() for element in [metadata[0] for metadata in cursor.description]]
 >    return pd.DataFrame([dict(zip(names, row)) for row in cursor], 
-                         columns=names) 
+>                         columns=names)  
+
 > df = as_pandas_DataFrame(crsr)
 
 # close the connection
